@@ -1,0 +1,15 @@
+#include<stdio.h>
+int main ()
+{
+int a,b, max;
+clrscr();
+printf("KOMAL\n");
+printf("Enter the value of a:");
+scanf("%d",&a);
+printf("Enter the value of b:");
+scanf("%d",&b);
+max = (a > b) ? a : b;
+printf("max value:%d\n",max);
+getch();
+return 0;
+}
